@@ -38,7 +38,7 @@ export default function App() {
 }
 
 /*
-  Sfida · il blackout — risposte prima di tornare ai dati veri.
+  Il blackout 
 
   1. Se dati-blackout.js avesse sette server, nella griglia continuerei a vedere
      sei schede: GrigliaServer usa sei <SchedaServer> scritti a mano, da
